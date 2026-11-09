@@ -2527,7 +2527,7 @@ public class HomeController implements Controller {
               if (!(ex instanceof InterruptedRecorderException)) {
                 if (ex instanceof RecorderException) {
                   String message = preferences.getLocalizedString(
-                      HomeController.class, "printError", home.getName());
+                          HomeController.class, "printError", home.getName());
                   getView().showError(message);
                 } else {
                   ex.printStackTrace();
